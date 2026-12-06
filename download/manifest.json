@@ -5,19 +5,19 @@
   "sha256": "fda502d71f8e31d62e9524cba62b20604234ba5ad01d3c14e4b06454743684eb",
   "parts": [
     {
-      "name": "yaban.part.aa",
+      "name": "yaban-0.4.1.part.aa",
       "size": 25165824
     },
     {
-      "name": "yaban.part.ab",
+      "name": "yaban-0.4.1.part.ab",
       "size": 25165824
     },
     {
-      "name": "yaban.part.ac",
+      "name": "yaban-0.4.1.part.ac",
       "size": 25165824
     },
     {
-      "name": "yaban.part.ad",
+      "name": "yaban-0.4.1.part.ad",
       "size": 12653221
     }
   ]
