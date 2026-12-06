@@ -160,10 +160,10 @@
       <div class="vitrine"><div class="vitrine-glass"><img src="img/ex-friends.jpg" width="1600" height="900" loading="lazy" alt="Gündüz çimenli bir yamaçta beş hayatta kalan, ellerinde mızrak, sopa ve arbalet"></div></div>
       <div class="label">
         <h3>Arkadaşlarınla</h3>
-        <p>Biriniz menüden <b>Sunucu Kur</b>'a basar, diğerleri onun IP adresini yazıp <b>Katıl</b>'a basar. Sekiz kişiye kadar birlikte ya da birbirinize karşı oynayabilirsiniz. <b>V</b>'ye basılı tutunca konuşursun; sesini yakındakiler duyar.</p>
+        <p>Biriniz <b>Sunucu Kur → Oda kodlu sunucu kur</b>'a basar; oda kodu kendiliğinden panoya kopyalanır. Arkadaşın <b>Sunucuya Katıl</b>'a kodu yapıştırır, o kadar. Port yönlendirme gerekmez. Sekiz kişiye kadar birlikte ya da birbirinize karşı oynayabilirsiniz. <b>V</b>'ye basılı tutunca konuşursun; sesini yakındakiler duyar.</p>
         <ul>
-          <li>Aynı ev ağında: sunucunun yerel IP'si yeter</li>
-          <li>İnternetten: 24560 UDP portu yönlendirilir ya da Tailscale / ZeroTier</li>
+          <li>Kodu unuttuysan: oyunda Esc → Kopyala</li>
+          <li>İstersen eskisi gibi IP ile de bağlanabilirsin</li>
           <li>Yazılı sohbet: Enter</li>
         </ul>
         <p class="accession">Env. YB-07 · Çevrimiçi</p>
@@ -282,9 +282,9 @@
       <div class="desk-card">
         <h3>Arkadaşlarla bağlantı</h3>
         <dl class="pairs">
-          <div><dt>Sunucu kuran</dt><dd>Menü → Sunucu Kur. Port 24560 (UDP).</dd></div>
-          <div><dt>Aynı ev ağı</dt><dd>Katılan, sunucunun yerel IP'sini yazar (ör. 192.168.1.20).</dd></div>
-          <div><dt>İnternetten</dt><dd>Sunucu kuranın modeminde 24560 UDP yönlendirilir ve dış IP paylaşılır. Daha kolayı: herkes Tailscale ya da ZeroTier'e girer, o ağdaki IP kullanılır.</dd></div>
+          <div><dt>Oda kodu</dt><dd>Sunucu Kur → Oda kodlu sunucu kur. Kod panoya kopyalanır; arkadaşın Katıl'a yapıştırır. Bağlantı önce doğrudan denenir, olmazsa aracı sunucu üzerinden geçer.</dd></div>
+          <div><dt>Aynı ev ağı</dt><dd>İstersen IP ile: katılan, sunucunun yerel IP'sini yazar (ör. 192.168.1.20).</dd></div>
+          <div><dt>Kod çalışmazsa</dt><dd>Oda kodu ücretsiz, ortak bir aracı sunucu (noray, tomfol.io) kullanır; kapalıysa IP ile bağlan: 24560 UDP portu yönlendirilir ya da Tailscale / ZeroTier.</dd></div>
           <div><dt>Kayıt</dt><dd>Dünya her dakika kaydedilir; aynı isimle dönen oyuncu kaldığı yerden devam eder.</dd></div>
         </dl>
       </div>
@@ -320,6 +320,7 @@
       <li><b lang="en">Jolt Physics</b><span>Fizik · MIT</span></li>
       <li><b lang="en">Terrain3D</b><span>Arazi · MIT</span></li>
       <li><b lang="en">Effekseer</b><span>Ateş ve vuruş efektleri · MIT</span></li>
+      <li><b lang="en">netfox.noray</b><span>Oda koduyla bağlantı · MIT</span></li>
       <li><b lang="en">Quaternius</b><span>Ağaçlar, dinozorlar, insan karakterleri ve animasyonlar · CC0</span></li>
       <li><b lang="en">Kenney</b><span>Aletler, eşyalar, sesler · CC0</span></li>
       <li><b lang="en">ambientCG</b><span>Zemin, kaya, ahşap ve metal dokuları · CC0</span></li>

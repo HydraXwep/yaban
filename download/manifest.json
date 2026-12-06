@@ -1,24 +1,24 @@
 {
-  "version": "0.4.2",
-  "file": "Yaban-0.4.2-windows.zip",
-  "size": 88157287,
-  "sha256": "9a1390782f1d079f44e70296fb3f61c879bd6d7a112dc78b6d9efb8df3da5773",
+  "version": "0.4.3",
+  "file": "Yaban-0.4.3-windows.zip",
+  "size": 88189550,
+  "sha256": "c4c855337a81cccd89030a1ad17dbc60f0857031616bd37db80f8f81fb3b3755",
   "parts": [
     {
-      "name": "yaban-0.4.2.part.aa",
+      "name": "yaban-0.4.3.part.aa",
       "size": 25165824
     },
     {
-      "name": "yaban-0.4.2.part.ab",
+      "name": "yaban-0.4.3.part.ab",
       "size": 25165824
     },
     {
-      "name": "yaban-0.4.2.part.ac",
+      "name": "yaban-0.4.3.part.ac",
       "size": 25165824
     },
     {
-      "name": "yaban-0.4.2.part.ad",
-      "size": 12659815
+      "name": "yaban-0.4.3.part.ad",
+      "size": 12692078
     }
   ]
 }
