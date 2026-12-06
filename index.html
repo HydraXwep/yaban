@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yaban — dinozorlu bir dünyada hayatta kal · Ücretsiz indir</title>
+<meta name="description" content="Yaban: Rust ve ARK karışımı, ücretsiz bir hayatta kalma oyunu. Sonsuz bir dünyada odun kes, üs kur, dinozor evcilleştir; tek başına ya da arkadaşlarınla. Windows için indir.">
+<meta property="og:title" content="Yaban — dinozorlu bir dünyada hayatta kal">
+<meta property="og:description" content="Ücretsiz, erken erişim. Sonsuz dünya, üs kurma, dinozor evcilleştirme, çevrimiçi oyun ve sesli sohbet.">
+<meta property="og:image" content="img/hero.jpg">
+<meta name="theme-color" content="#14110d">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/cinzel-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/alegreya-sans-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" class="defs" aria-hidden="true">
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v12m0 0-5-5m5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13m0 0-5-5m5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="mark" viewBox="0 0 32 32"><path d="M16 2.5 28.5 9v14L16 29.5 3.5 23V9z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10 9.5 16 17l6-7.5M16 17v7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5 10 17l9-10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="directory">
+  <a class="directory-home" href="#giris" aria-label="Yaban, başa dön">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#mark"/></svg>
+    <span>Yaban</span>
+  </a>
+  <nav aria-label="Kat planı">
+    <ol>
+      <li><a href="#sergiler"><span class="room" aria-hidden="true">A</span>Sergiler</a></li>
+      <li><a href="#turler"><span class="room" aria-hidden="true">B</span>Türler</a></li>
+      <li><a href="#galeri"><span class="room" aria-hidden="true">C</span>Galeri</a></li>
+      <li><a href="#bilgi"><span class="room" aria-hidden="true">D</span>Ziyaretçi bilgisi</a></li>
+    </ol>
+  </nav>
+  <a class="directory-ticket" href="#bilet">Ücretsiz bilet</a>
+</header>
+
+<main>
+  <section class="foyer" id="giris" aria-labelledby="baslik">
+    <div class="hall-light" aria-hidden="true"></div>
+    <figure class="vitrine vitrine-grand" data-spot>
+      <div class="vitrine-glass">
+        <img src="img/hero.jpg" width="1920" height="1080" alt="Gün batımında çimenli bir yamaçta mızraklı ve sopalı hayatta kalanlar, arkada ağaçlar ve deniz" fetchpriority="high">
+      </div>
+      <figcaption class="plaque">
+        <h1 id="baslik">Yaban</h1>
+        <p class="plaque-line">Dinozorlarla dolu, sonu olmayan bir dünyada hayatta kal.</p>
+        <p class="plaque-meta"><span>Sergi No. 1</span><span>Erken erişim 0.4</span><span>Tek başına ya da arkadaşlarla</span></p>
+      </figcaption>
+    </figure>
+
+    <aside class="ticket" id="bilet" aria-labelledby="bilet-baslik">
+      <div class="ticket-body">
+        <h2 id="bilet-baslik">Giriş bileti</h2>
+        <p class="ticket-price">Ücretsiz</p>
+        <dl class="ticket-facts">
+          <div><dt>Sistem</dt><dd>Windows 10 / 11, 64-bit</dd></div>
+          <div><dt>Sürüm</dt><dd data-version>0.4</dd></div>
+          <div><dt>Boyut</dt><dd data-size>hazırlanıyor</dd></div>
+        </dl>
+        <button class="ticket-button" type="button" data-download>
+          <svg aria-hidden="true"><use href="#i-down"/></svg>
+          <span data-download-label>Bileti al, Windows'a indir</span>
+        </button>
+        <p class="ticket-small">Zip'i çıkar, <b>Yaban.exe</b>'yi aç. İlk açılışta Windows uyarı verebilir; <a href="#smartscreen">ne yapacağını burada anlattık</a>.</p>
+      </div>
+      <div class="ticket-stub" data-stub>
+        <div class="stub-perf" aria-hidden="true"></div>
+        <div class="stub-inner">
+          <span class="stub-text" data-stub-text>Yaban Doğa Tarihi Salonu</span>
+          <div class="stub-meter" role="progressbar" aria-label="İndirme ilerlemesi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" data-meter><span></span></div>
+        </div>
+      </div>
+      <a class="ticket-friends" href="#arkadaslarla">Arkadaşlarınla nasıl oynanır <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </aside>
+  </section>
+
+  <section class="gallery-hall" id="sergiler" aria-labelledby="sergiler-baslik">
+    <header class="hall-sign">
+      <h2 id="sergiler-baslik">Salondaki sergiler</h2>
+      <p class="room-tag">Salon A</p>
+      <p>Her vitrinde oyundan bir köşe var. Görseller oyunun kendisinden, düzenlenmeden alındı.</p>
+    </header>
+
+    <article class="exhibit" data-spot>
+      <div class="vitrine"><div class="vitrine-glass"><img src="img/ex-autumn.jpg" width="1600" height="1000" loading="lazy" alt="Sonbaharda sararmış ağaçlarla kaplı geniş bir ova ve uzakta karlı dağlar"></div></div>
+      <div class="label">
+        <h3>Sonu olmayan dünya</h3>
+        <p>Her yeni dünya bir tohumdan doğar ve senin bilgisayarında, sen yürüdükçe parça parça üretilir. Kıtalar, kıyılar, ormanlar, karlı dağlar. Aynı tohumu yazan herkes aynı dünyaya çıkar.</p>
+        <ul>
+          <li>Yaklaşık 65 × 65 km, kenarları açık deniz</li>
+          <li>Arkadaşın katılınca dünyayı kendi bilgisayarında üretir</li>
+          <li>Haritada 4 km'lik çevren</li>
+        </ul>
+        <p class="accession">Env. YB-02 · Arazi: <span lang="en">Terrain3D</span></p>
+      </div>
+    </article>
+
+    <article class="exhibit exhibit-flip" data-spot>
+      <div class="vitrine"><div class="vitrine-glass"><img src="img/ex-storm.jpg" width="1600" height="1000" loading="lazy" alt="Fırtınada kararmış gökyüzü, yağmur ve sise gömülmüş bir orman"></div></div>
+      <div class="label">
+        <h3>Hayatta kalmak</h3>
+        <p>Açlık, susuzluk, soğuk, yorgunluk. Sert bir darbe kanatır, yüksekten düşmek bacağını kırar, çiğ et midene dokunur, et birkaç gün içinde çürür. Bandaj, atel ve şifalı merhem yanında olsun.</p>
+        <ul>
+          <li>Islanınca daha çok üşürsün; çatı ve ateş kurutur</li>
+          <li>Uyku tulumunda uyu, yorgunluğun geçsin</li>
+          <li>Ölünce eşyaların sırt çantasında yerde kalır</li>
+        </ul>
+        <p class="accession">Env. YB-03 · Vücut ve sağlık</p>
+      </div>
+    </article>
+
+    <article class="exhibit exhibit-centre" data-spot>
+      <div class="vitrine"><div class="vitrine-glass"><img src="img/ex-base.jpg" width="1600" height="1000" loading="lazy" alt="Çimenlerin ortasında ahşap duvarlı bir üs, yanında taş bir ocak ve bacası"></div></div>
+      <div class="label">
+        <h3>Üs kurmak</h3>
+        <p>Temeli at, duvarları ör, kapını tak. Çekiçle ahşabı taşa, taşı metale çevir. Alet dolabı kurduğun yerde senden başkası inşa edemez, kapını açamaz.</p>
+        <ul>
+          <li>Temel, duvar, pencere, kat, merdiven</li>
+          <li>Ocak, tezgâh, sandık, kamp ateşi, ekim kutusu</li>
+          <li>Rust'taki gibi yetki ve kilitli kapılar</li>
+        </ul>
+        <p class="accession">Env. YB-04 · İnşa</p>
+      </div>
+    </article>
+
+    <article class="exhibit exhibit-flip" data-spot>
+      <div class="vitrine"><div class="vitrine-glass"><img src="img/ex-winter.jpg" width="1600" height="1000" loading="lazy" alt="Kışın kırağılı otlar, kar yağışı ve soluk bir ova"></div></div>
+      <div class="label">
+        <h3>Hava ve mevsimler</h3>
+        <p>Hava kendi kendine döner: açık, bulutlu, yağmur, şimşekli fırtına, sis. Üç günde bir mevsim değişir; sonbaharda yapraklar sararır, kışın kar yağar ve sıcaklık eksiye düşer.</p>
+        <ul>
+          <li>Sıcaklık geceye, yüksekliğe ve havaya göre değişir</li>
+          <li>Deri kıyafetler ve kürk başlık ısıtır</li>
+          <li>Ekinler yağmurda hızlı, kışın yavaş büyür</li>
+        </ul>
+        <p class="accession">Env. YB-05 · Hava</p>
+      </div>
+    </article>
+
+    <article class="exhibit exhibit-small" data-spot>
+      <div class="vitrine"><div class="vitrine-glass"><img src="img/ex-weapons.jpg" width="1280" height="720" loading="lazy" alt="Birinci şahıs görünümde elde tutulan taş uçlu tahta mızrak, önde yamaç ve deniz"></div></div>
+      <div class="label">
+        <h3>İlkel silahlar</h3>
+        <p>Taşla başlarsın, mızrak, sopa ve yayla devam edersin. Mızrağı fırlatıp yerden geri alabilir, kemik bıçakla leşten fazlasını kesebilir, tezgâhta arbalet yapabilirsin. Her alet kullandıkça aşınır; T ile tamir edersin.</p>
+        <ul>
+          <li>Tahta ve taş mızrak, kemik sopa, kemik bıçak, pala</li>
+          <li>Av yayı, arbalet, tahta ve kemik ok</li>
+          <li>Kemik, dinozor leşlerinden çıkar</li>
+        </ul>
+        <p class="accession">Env. YB-06 · Silahlar</p>
+      </div>
+    </article>
+
+    <article class="exhibit exhibit-flip" id="arkadaslarla" data-spot>
+      <div class="vitrine"><div class="vitrine-glass"><img src="img/ex-friends.jpg" width="1600" height="900" loading="lazy" alt="Gündüz çimenli bir yamaçta beş hayatta kalan, ellerinde mızrak, sopa ve arbalet"></div></div>
+      <div class="label">
+        <h3>Arkadaşlarınla</h3>
+        <p>Biriniz menüden <b>Sunucu Kur</b>'a basar, diğerleri onun IP adresini yazıp <b>Katıl</b>'a basar. Sekiz kişiye kadar birlikte ya da birbirinize karşı oynayabilirsiniz. <b>V</b>'ye basılı tutunca konuşursun; sesini yakındakiler duyar.</p>
+        <ul>
+          <li>Aynı ev ağında: sunucunun yerel IP'si yeter</li>
+          <li>İnternetten: 24560 UDP portu yönlendirilir ya da Tailscale / ZeroTier</li>
+          <li>Yazılı sohbet: Enter</li>
+        </ul>
+        <p class="accession">Env. YB-07 · Çevrimiçi</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="species" id="turler" aria-labelledby="turler-baslik">
+    <header class="hall-sign">
+      <h2 id="turler-baslik">Türler salonu</h2>
+      <p class="room-tag">Salon B</p>
+      <p>Adada altı tür yaşıyor. Kimi seni avlar, kimi yalnızca meyve ister.</p>
+    </header>
+    <div class="cases">
+      <article class="case" data-spot>
+        <div class="case-glass"><img src="img/sp-velociraptor.jpg" width="1100" height="688" loading="lazy" alt="Çimenlerin içinde yandan görünen kahverengi bir velociraptor"></div>
+        <div class="case-label">
+          <h3>Raptor</h3>
+          <p class="latin">Velociraptor</p>
+          <p>Ormanlarda iki üç kişilik sürülerle avlanır; geceleri daha cesurdur. Ateşin yanına yaklaşmaz.</p>
+          <p class="case-tag case-tag-danger">Saldırgan · evcilleşmez</p>
+        </div>
+      </article>
+      <article class="case" data-spot>
+        <div class="case-glass"><img src="img/sp-trex.jpg" width="1100" height="688" loading="lazy" alt="Ovada yandan görünen yeşil gri bir Tyrannosaurus rex"></div>
+        <div class="case-label">
+          <h3>T-Rex</h3>
+          <p class="latin">Tyrannosaurus rex</p>
+          <p>Dağlarda yalnız dolaşır. Bir ısırığı can çubuğunun yarısını götürür; acıkınca öteki dinozorları da avlar.</p>
+          <p class="case-tag case-tag-danger">Saldırgan · evcilleşmez</p>
+        </div>
+      </article>
+      <article class="case" data-spot>
+        <div class="case-glass"><img src="img/sp-triceratops.jpg" width="1100" height="688" loading="lazy" alt="Ovada yandan görünen gri bir triceratops"></div>
+        <div class="case-label">
+          <h3>Triceratops</h3>
+          <p class="latin">Triceratops</p>
+          <p>Ovada otlar, sataşana boynuzlarıyla karşılık verir. 25 meyveyle evcilleşir, sırtına binilir.</p>
+          <p class="case-tag">Savunmacı · binilir</p>
+        </div>
+      </article>
+      <article class="case" data-spot>
+        <div class="case-glass"><img src="img/sp-stegosaurus.jpg" width="1100" height="688" loading="lazy" alt="Ovada yandan görünen sırtı plakalı bir stegosaurus"></div>
+        <div class="case-label">
+          <h3>Stegosaurus</h3>
+          <p class="latin">Stegosaurus</p>
+          <p>Ormanda dolaşır, kuyruğu tehlikelidir. 20 meyveyle evcilleşir, sırtına binilir.</p>
+          <p class="case-tag">Savunmacı · binilir</p>
+        </div>
+      </article>
+      <article class="case" data-spot>
+        <div class="case-glass"><img src="img/sp-parasaurolophus.jpg" width="1100" height="688" loading="lazy" alt="Ovada yandan görünen başı tepeli bir parasaurolophus"></div>
+        <div class="case-label">
+          <h3>Parasaur</h3>
+          <p class="latin">Parasaurolophus</p>
+          <p>Sürü hâlinde gezer, yırtıcı görünce kaçar. Adanın en hızlısı; 10 meyveyle evcilleşir.</p>
+          <p class="case-tag">Ürkek · binilir</p>
+        </div>
+      </article>
+      <article class="case" data-spot>
+        <div class="case-glass"><img src="img/sp-apatosaurus.jpg" width="1100" height="688" loading="lazy" alt="Ovada uzun boyunlu, yandan görünen bir apatosaurus"></div>
+        <div class="case-label">
+          <h3>Bronto</h3>
+          <p class="latin">Apatosaurus</p>
+          <p>Dev ve yavaş. Saldırırsan ezer geçer. 50 meyveyle evcilleşir, seni takip eder.</p>
+          <p class="case-tag">Savunmacı · evcilleşir</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="corridor" id="galeri" aria-labelledby="galeri-baslik">
+    <header class="hall-sign">
+      <h2 id="galeri-baslik">Galeri koridoru</h2>
+      <p class="room-tag">Salon C</p>
+      <p>Büyütmek için bir resme dokun.</p>
+    </header>
+    <ul class="frames">
+      <li><button type="button" data-full="img/ex-dusk.jpg"><img src="img/ex-dusk.jpg" width="1600" height="1000" loading="lazy" alt="Pembe mor bir gün batımında çimenler ve uzakta dağlar"></button></li>
+      <li><button type="button" data-full="img/g-map.jpg"><img src="img/g-map.jpg" width="1280" height="720" loading="lazy" alt="Oyun içi harita: kıyı, ormanlar ve karlı dağlarla 4 km'lik çevre"></button></li>
+      <li><button type="button" data-full="img/g-night.jpg"><img src="img/g-night.jpg" width="1280" height="720" loading="lazy" alt="Gece meşale ışığında bir yamaç"></button></li>
+      <li><button type="button" data-full="img/g-coast.jpg"><img src="img/g-coast.jpg" width="1280" height="720" loading="lazy" alt="Gündüz deniz kıyısında ağaçlı bir yamaç"></button></li>
+      <li><button type="button" data-full="img/g-inventory.jpg"><img src="img/g-inventory.jpg" width="1280" height="720" loading="lazy" alt="Envanter ve üretim ekranı"></button></li>
+      <li><button type="button" data-full="img/g-night2.jpg"><img src="img/g-night2.jpg" width="1280" height="720" loading="lazy" alt="Ay ışığında bulutlu bir gece, uzakta deniz"></button></li>
+      <li><button type="button" data-full="img/g-winter-hud.jpg"><img src="img/g-winter-hud.jpg" width="1280" height="720" loading="lazy" alt="Kar yağışında oyun ekranı, üstte sıcaklık eksi dokuz derece"></button></li>
+    </ul>
+  </section>
+
+  <section class="desk" id="bilgi" aria-labelledby="bilgi-baslik">
+    <header class="hall-sign">
+      <h2 id="bilgi-baslik">Ziyaretçi bilgisi</h2>
+      <p class="room-tag">Salon D</p>
+      <p>Kurulum, Windows uyarısı, arkadaşlarla bağlantı ve tuşlar.</p>
+    </header>
+    <div class="desk-grid">
+      <div class="desk-card">
+        <h3>Kurulum</h3>
+        <ol class="steps">
+          <li>Yukarıdaki biletten zip'i indir.</li>
+          <li>Zip'e sağ tıkla, <b>Tümünü ayıkla</b>.</li>
+          <li>Klasördeki <b>Yaban.exe</b>'yi çalıştır. Kurulum gerekmez.</li>
+          <li>İlk dünyanın açılışı birkaç saniye sürer; dünya diskte büyüdükçe yeni yerler önbellekten gelir.</li>
+        </ol>
+        <p class="note">İhtiyaç: Windows 10 veya 11 (64-bit) ve Vulkan destekli bir ekran kartı. Ekran kartı zorlanırsa oyunda <b>Esc → Grafik kalitesi</b>'ni Düşük yap.</p>
+      </div>
+      <div class="desk-card" id="smartscreen">
+        <h3>“Windows bilgisayarınızı korudu” uyarısı</h3>
+        <p>Yaban küçük, bağımsız bir oyun ve dijital imzası yok. Bu yüzden Windows ilk açılışta mavi bir uyarı gösterebilir.</p>
+        <ol class="steps">
+          <li><b>Ek bilgi</b>'ye tıkla.</li>
+          <li><b>Yine de çalıştır</b>'a bas.</li>
+        </ol>
+        <p class="note">İndirdiğin dosyanın bütünlüğünü site kendisi denetler: indirme bitince SHA-256 özeti burada gösterilenle eşleşmezse sana söyler.</p>
+        <p class="hash" data-hash hidden></p>
+      </div>
+      <div class="desk-card">
+        <h3>Arkadaşlarla bağlantı</h3>
+        <dl class="pairs">
+          <div><dt>Sunucu kuran</dt><dd>Menü → Sunucu Kur. Port 24560 (UDP).</dd></div>
+          <div><dt>Aynı ev ağı</dt><dd>Katılan, sunucunun yerel IP'sini yazar (ör. 192.168.1.20).</dd></div>
+          <div><dt>İnternetten</dt><dd>Sunucu kuranın modeminde 24560 UDP yönlendirilir ve dış IP paylaşılır. Daha kolayı: herkes Tailscale ya da ZeroTier'e girer, o ağdaki IP kullanılır.</dd></div>
+          <div><dt>Kayıt</dt><dd>Dünya her dakika kaydedilir; aynı isimle dönen oyuncu kaldığı yerden devam eder.</dd></div>
+        </dl>
+      </div>
+      <div class="desk-card desk-keys">
+        <h3>Tuşlar</h3>
+        <table>
+          <tbody>
+            <tr><th scope="row"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></th><td>Yürü · <kbd>Shift</kbd> koş · <kbd>Space</kbd> zıpla</td></tr>
+            <tr><th scope="row"><kbd>Sol tık</kbd></th><td>Vur, topla, ateş et, ye, yerleştir</td></tr>
+            <tr><th scope="row"><kbd>Sağ tık</kbd></th><td>Mızrak fırlat · yapı parçası seç · çekiçle yık</td></tr>
+            <tr><th scope="row"><kbd>E</kbd></th><td>Topla, aç, besle, uyu, hasat et</td></tr>
+            <tr><th scope="row"><kbd>G</kbd></th><td>Evcil dinozora bin / in</td></tr>
+            <tr><th scope="row"><kbd>Tab</kbd></th><td>Envanter ve üretim</td></tr>
+            <tr><th scope="row"><kbd>T</kbd></th><td>Elindekini tamir et</td></tr>
+            <tr><th scope="row"><kbd>V</kbd></th><td>Basılı tut, konuş</td></tr>
+            <tr><th scope="row"><kbd>M</kbd> · <kbd>Esc</kbd></th><td>Harita · menü ve ayarlar</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="honest">
+      <h3>Henüz eksik olanlar</h3>
+      <p>Yaban erken erişimde. Şimdilik yalnızca Windows sürümü var, arayüz yalnızca Türkçe, oyun kolu desteklenmiyor, kıyafetler karakterin üstünde görünmüyor ve dinozorlar dışında hayvan yok. Bir hata bulursan arkadaşına değil, bize söyle; düzeltelim.</p>
+    </div>
+  </section>
+
+  <section class="credits" aria-labelledby="emek-baslik">
+    <h2 id="emek-baslik">Emeği geçenler</h2>
+    <p>Yaban'ı açık kaynak araçlar ve cömert sanatçıların ücretsiz paylaştığı modellerle yaptık.</p>
+    <ul class="credit-wall">
+      <li><b lang="en">Godot Engine 4.7</b><span>Oyun motoru · MIT</span></li>
+      <li><b lang="en">Jolt Physics</b><span>Fizik · MIT</span></li>
+      <li><b lang="en">Terrain3D</b><span>Arazi · MIT</span></li>
+      <li><b lang="en">Effekseer</b><span>Ateş ve vuruş efektleri · MIT</span></li>
+      <li><b lang="en">Quaternius</b><span>Ağaçlar, dinozorlar, insan karakterleri ve animasyonlar · CC0</span></li>
+      <li><b lang="en">Kenney</b><span>Aletler, eşyalar, sesler · CC0</span></li>
+      <li><b lang="en">ambientCG</b><span>Zemin, kaya, ahşap ve metal dokuları · CC0</span></li>
+      <li><b lang="en">Google Fonts</b><span>Cinzel ve Alegreya Sans · OFL</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="exit">
+  <p><span>Yaban</span> <span>· erken erişim 0.4</span> <span>· ücretsiz</span></p>
+  <a href="#bilet">Bileti al <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+</footer>
+
+<dialog class="viewer" aria-label="Büyük resim">
+  <button type="button" class="viewer-close" aria-label="Kapat" data-close><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  <div class="viewer-frame" data-viewer-frame></div>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>
